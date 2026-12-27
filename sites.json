@@ -1,0 +1,12 @@
+{
+  "title": "qualityslop",
+  "domain": "qualityslop.fyi",
+  "tagline": "An index of things hosted here.",
+  "sites": [
+    {
+      "name": "YouLLM",
+      "url": "https://gallery.qualityslop.fyi/index.html",
+      "description": "Short films made locally, with their sources and credits."
+    }
+  ]
+}

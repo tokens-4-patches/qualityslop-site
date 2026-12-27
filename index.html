@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>qualityslop.fyi</title>
+<meta name="description" content="An index of things hosted here.">
+<meta name="color-scheme" content="light only">
+<link rel="canonical" href="https://qualityslop.fyi/">
+<style>
+@font-face { font-family: "Atkinson"; src: url("fonts/Atkinson-normal-400.woff2") format("woff2"); font-weight: 400; font-style: normal; font-display: swap; }
+@font-face { font-family: "Atkinson"; src: url("fonts/Atkinson-normal-700.woff2") format("woff2"); font-weight: 700; font-style: normal; font-display: swap; }
+@font-face { font-family: "Newsreader"; src: url("fonts/Newsreader-normal-500.woff2") format("woff2"); font-weight: 500; font-style: normal; font-display: swap; }
+:root { --bg:#ffffff; --ink:#0f0f0f; --muted:#606060; --red:#e5352b; }
+* { box-sizing: border-box; }
+html { background: var(--bg); color-scheme: light only; }
+body { margin: 0; background: var(--bg); color: var(--ink); font-family: "Atkinson", system-ui, -apple-system, "Segoe UI", sans-serif; font-size: 15px; line-height: 1.45; -webkit-font-smoothing: antialiased; }
+.wrap { max-width: 720px; margin: 0 auto; padding: clamp(48px, 10vh, 110px) 24px 72px; }
+.masthead { margin: 0 0 clamp(44px, 7vh, 80px); }
+h1 { font-family: "Newsreader", Georgia, serif; font-weight: 500; font-size: clamp(58px, 12vw, 104px); line-height: .88; letter-spacing: -.035em; margin: 0; }
+h1 span { color: var(--red); font-size: .42em; letter-spacing: -.01em; margin-left: 5px; }
+.lede { margin: 22px 0 0; color: var(--muted); font-size: 16px; max-width: 42ch; }
+.sites { display: grid; gap: 2px; }
+.site { display: block; padding: 16px 0; color: inherit; text-decoration: none; outline-offset: 4px; }
+.site h2 { font-family: "Newsreader", Georgia, serif; font-weight: 500; font-size: clamp(28px, 5vw, 34px); line-height: 1.1; letter-spacing: -.015em; margin: 0 0 5px; transition: color .12s ease; }
+.site p { margin: 0; color: var(--muted); font-size: 15px; max-width: 52ch; }
+.site .url { display: block; margin-top: 7px; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12px; color: var(--muted); }
+.site:hover h2, .site:focus-visible h2 { color: var(--red); }
+.site:focus-visible { outline: 2px solid #3b6fb6; border-radius: 4px; }
+@media (prefers-reduced-motion: reduce) { .site h2 { transition: none; } }
+</style>
+</head>
+<body>
+<main class="wrap">
+  <header class="masthead">
+    <h1>qualityslop<span>.fyi</span></h1>
+    <p class="lede">An index of things hosted here.</p>
+  </header>
+  <nav class="sites" aria-label="Sites">
+<a class="site" href="https://gallery.qualityslop.fyi/index.html"><h2>YouLLM</h2><p>Short films made locally, with their sources and credits.</p><span class="url">gallery.qualityslop.fyi</span></a>
+  </nav>
+</main>
+</body>
+</html>
